@@ -1,0 +1,111 @@
+/*
+ * probatum.tech minimal page stylesheet (9 December 2026). DRAFT.
+ *
+ * Colours are COPIED from the product's v5 tokens (not imported: the website stays separate from the product,
+ * RULING 551 (10)). No web fonts, no script, no cookie, no analytics, no third-party request.
+ *
+ * Contrast (WCAG 2.2 ratios computed from these values, not measured in a browser): ink on ground 16.5; ink-soft on
+ * ground 6.3; accent on ground 7.8, on white 8.5; white on banner 8.2; the review tag colour on ground 5.4.
+ * Focus ring on ground 3.7 (non-text needs 3).
+ *
+ * REVIEW MODE: while <body class="review"> is present, every element with data-row shows its claim row after it.
+ * Removing that class and the draft banner is a publication step. Remove them only after approval.
+ */
+
+:root {
+  --ground: #F6F4EF;
+  --sheet: #FFFFFF;
+  --ink: #15161A;
+  --ink-soft: #5C5A55;
+  --rule: #E2DED5;
+  --accent: #2438C7;
+  --pending: #8A5A00;
+  --pending-soft: #FBF0DD;
+  --banner: #9B1C1C;
+  --focus: #3a7fd5;
+  --measure: 68ch;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--ground); color: var(--ink); }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+a { color: var(--accent); }
+a:focus-visible, .skip:focus { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 16px; top: 8px; background: var(--sheet); padding: 4px 8px; }
+
+.draft-banner {
+  background: var(--banner);
+  color: #FFFFFF;
+  font-weight: 700;
+  text-align: center;
+  padding: 10px 16px;
+}
+
+header.site, main, footer.site {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+header.site { padding-top: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--rule); }
+.wordmark { font-weight: 700; font-size: 1.25rem; color: var(--ink); text-decoration: none; }
+
+section { padding: 40px 0; border-bottom: 1px solid var(--rule); }
+.opening { padding: 56px 0 48px; }
+
+h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 20px; font-weight: 650; max-width: 30ch; }
+h2 { font-size: 1.375rem; margin: 0 0 16px; font-weight: 650; }
+section h2:not(:first-child) { margin-top: 28px; }
+p { margin: 0 0 12px; max-width: var(--measure); }
+.lead { font-size: 1.1875rem; color: var(--ink-soft); }
+
+.button {
+  display: inline-block;
+  padding: 10px 18px;
+  background: var(--accent);
+  color: #FFFFFF;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+ul.cards { list-style: none; margin: 16px 0 0; padding: 0; }
+ul.cards li { background: var(--sheet); border: 1px solid var(--rule); border-radius: 6px; padding: 14px 18px; margin-bottom: 10px; }
+
+footer.site { padding-top: 24px; padding-bottom: 48px; color: var(--ink-soft); font-size: 0.9375rem; }
+
+/* A value still to be supplied. A published page carries none. */
+.placeholder {
+  background: var(--pending-soft);
+  border: 1px dashed var(--pending);
+  border-radius: 4px;
+  color: var(--pending);
+  padding: 0 6px;
+}
+
+/* Review mode only: show each claim row beside its sentence. */
+.review [data-row]::after {
+  content: " [" attr(data-row) "]";
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 0.6875rem;
+  font-weight: 400;
+  color: var(--pending);
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  body { font-size: 1rem; }
+  h1 { font-size: 1.5rem; }
+  .opening { padding: 32px 0; }
+}
