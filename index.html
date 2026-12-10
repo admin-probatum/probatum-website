@@ -4,34 +4,419 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Probatum Systems is developing a configurable compliance management software platform, initially for medical device and IVD manufacturers.">
 <title>Probatum Systems</title>
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="site">
-  <span class="wordmark">Probatum Systems</span>
+<header class="site-head">
+  <div class="wrap">
+    <a class="wordmark" href="#main">
+      <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true" focusable="false"><rect x="1" y="1" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"/><path d="M6 11.5l3.2 3.2L16 7.8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      <span>Probatum Systems</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#capabilities">Capabilities</a></li>
+        <li><a href="#regulated">Regulated work</a></li>
+        <li><a href="#questions">Questions</a></li>
+        <li class="nav-cta-item"><a class="nav-cta" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
 
 <main id="main">
 
-<section class="opening" aria-label="Opening">
-  <h1>Probatum Systems is developing a configurable compliance management software platform, initially for medical device and IVD manufacturers.</h1>
-  <p class="lead">The platform is in development. This site describes work in progress, not a product on sale.</p>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <div>
+      <p class="hero-eyebrow">
+        <span class="status status--dev">
+          <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6 1a5 5 0 0 1 0 10z" fill="currentColor"/></svg>
+          In development
+        </span>
+        <span class="label">For medical device and IVD manufacturers</span>
+      </p>
+      <h1 id="hero-title">Joined-up quality. Records built to prove what happened.</h1>
+      <p class="lead">Probatum Systems is developing a configurable compliance management software platform, initially for medical device and IVD manufacturers.</p>
+      <p class="note">The platform is in development. This site describes work in progress, not a product on sale.</p>
+      <div class="actions">
+        <a class="btn btn--primary" href="mailto:info@probatumsystems.com">Talk to us about design partnership</a>
+        <a class="btn btn--ghost" href="#approach">See the approach</a>
+      </div>
+    </div>
+
+    <figure class="screen" aria-labelledby="fig-step-cap">
+      <div class="frame" aria-hidden="true">
+        <div class="frame-bar">
+          <span class="label">Batch record · B-0142 · Step 4 of 12</span>
+          <span class="status status--signed">
+            <svg width="12" height="12" viewBox="0 0 12 12" focusable="false"><circle cx="6" cy="6" r="6" fill="currentColor"/><path d="M3.2 6.2l1.9 1.9 3.8-4" fill="none" stroke="#fff" stroke-width="1.5"/></svg>
+            Verified
+          </span>
+        </div>
+        <div class="frame-body">
+          <div class="m-title"><strong>Weigh sodium chloride</strong><span class="label">Bench · second-person verification</span></div>
+          <dl class="m-kv">
+            <div><dt>Target</dt><dd>29.22 <small>g</small></dd></div>
+            <div><dt>Limits</dt><dd>±0.05 <small>g</small></dd></div>
+            <div><dt>Recorded</dt><dd>29.24 <small>g</small></dd></div>
+          </dl>
+          <div class="sig">
+            <span class="status status--signed"><svg width="12" height="12" viewBox="0 0 12 12" focusable="false"><circle cx="6" cy="6" r="6" fill="currentColor"/><path d="M3.2 6.2l1.9 1.9 3.8-4" fill="none" stroke="#fff" stroke-width="1.5"/></svg>Performed</span>
+            <span class="sig-who">A. Patel</span>
+            <span></span>
+            <span class="sig-meta">Re-authenticated · server time 2026-12-10 09:41 UTC</span>
+          </div>
+          <div class="sig">
+            <span class="status status--signed"><svg width="12" height="12" viewBox="0 0 12 12" focusable="false"><circle cx="6" cy="6" r="6" fill="currentColor"/><path d="M3.2 6.2l1.9 1.9 3.8-4" fill="none" stroke="#fff" stroke-width="1.5"/></svg>Verified</span>
+            <span class="sig-who">J. Okafor</span>
+            <span></span>
+            <span class="sig-meta">Re-authenticated · server time 2026-12-10 09:44 UTC</span>
+          </div>
+          <div class="hash"><span>Signed content · SHA-256</span><span>3f9a 07c2 … 8d41 c21e</span></div>
+        </div>
+      </div>
+      <figcaption id="fig-step-cap">Illustrative rendering of a batch step in the platform in development. Names and values are fictional.</figcaption>
+    </figure>
+  </div>
 </section>
 
-<section aria-labelledby="contact-heading" id="contact">
-  <h2 id="contact-heading">Contact</h2>
-  <p>To talk to us about investment or becoming a design partner, email <a href="mailto:info@probatumsystems.com">info@probatumsystems.com</a>.</p>
+<section class="section" aria-labelledby="problem-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="label">01 · The problem</p>
+        <figure class="paper-fig" aria-labelledby="fig-paper-cap">
+          <div class="paper" aria-hidden="true">
+            <p class="paper-head"><span>Batch record</span><span>Page 3 of 9</span></p>
+            <div class="paper-row paper-row--hd"><span>Step</span><span>Result</span><span>Done by</span><span>Checked by</span></div>
+            <div class="paper-row"><span>4. Weigh NaCl</span><span><s>29.42</s> 29.24 g</span><span class="ink">AP 10/12</span><span class="blank"></span></div>
+            <div class="paper-row"><span>5. Dissolve</span><span>✓</span><span class="ink">AP</span><span class="ink">J.O.</span></div>
+            <div class="paper-row"><span>6. pH</span><span><s>7.41</s> 7.14</span><span class="ink">AP</span><span class="ink">J.O. 11/12</span></div>
+            <p class="sticky">see deviation log, p. 3?</p>
+          </div>
+          <figcaption id="fig-paper-cap">Illustrative: the same work on paper. Who corrected what, and why, is left for the reviewer to work out.</figcaption>
+        </figure>
+      </div>
+      <div>
+        <h2 id="problem-title">Quality evidence is scattered, and joined up by hand.</h2>
+        <p>In many small regulated manufacturers, quality records live on paper, in spreadsheets and in separate systems that do not know about one another. A document revision, a deviation or a nonconformance has to be carried into every other record it affects by a person, and checked again line by line.</p>
+      </div>
+    </div>
+    <ul class="problems">
+      <li>
+        <p class="label">Signatures</p>
+        <h3>A signature on paper cannot show what it covered.</h3>
+        <p>A reviewer has to trust that the page signed is the page they are reading.</p>
+      </li>
+      <li>
+        <p class="label">Corrections</p>
+        <h3>Corrections are hard to follow.</h3>
+        <p>Crossings-out, late entries and loose notes leave the reviewer to reconstruct who changed what, and why.</p>
+      </li>
+      <li>
+        <p class="label">Release</p>
+        <h3>The release decision rests on scattered evidence.</h3>
+        <p>Steps, deviations and reviews sit in different places, and every one is checked again before a batch can go.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section--sunk" id="approach" aria-labelledby="approach-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">02 · The approach</p>
+      <div>
+        <h2 id="approach-title">Records that carry their own evidence.</h2>
+        <p>Joining records up is only half of it. The platform is being designed so that each record also shows who did what, when, and on what basis, and so that a reviewer can rely on the record rather than re-checking it.</p>
+      </div>
+    </div>
+
+    <article class="principle">
+      <div class="principle-text">
+        <p class="label">Signatures</p>
+        <h3>Signatures bound to content</h3>
+        <p>Every electronic signature records who signed, its meaning and a server timestamp, is bound to a fingerprint of the exact content signed, and requires the signer to re-authenticate.</p>
+      </div>
+      <figure class="screen" aria-labelledby="fig-sig-cap">
+        <div class="frame" aria-hidden="true">
+          <div class="frame-bar"><span class="label">Signature · Approved</span><span class="label">Document DOC-0218 rev 3</span></div>
+          <div class="frame-body">
+            <dl class="m-kv">
+              <div><dt>Signer</dt><dd>R. Mendes</dd></div>
+              <div><dt>Meaning</dt><dd>Approved</dd></div>
+              <div><dt>Server time</dt><dd>14:02 <small>UTC</small></dd></div>
+            </dl>
+            <div class="hash"><span>Content fingerprint · SHA-256</span><span>b71e 4a09 … 02fd 9c3a</span></div>
+            <div class="entry">
+              <div class="entry-top"><span class="label">Verification</span>
+                <span class="status status--signed"><svg width="12" height="12" viewBox="0 0 12 12" focusable="false"><circle cx="6" cy="6" r="6" fill="currentColor"/><path d="M3.2 6.2l1.9 1.9 3.8-4" fill="none" stroke="#fff" stroke-width="1.5"/></svg>Content matches</span></div>
+              <p>If the signed content changes, the fingerprint no longer matches and the signature no longer verifies.</p>
+            </div>
+          </div>
+        </div>
+        <figcaption id="fig-sig-cap">Illustrative rendering. Names and values are fictional.</figcaption>
+      </figure>
+    </article>
+
+    <article class="principle principle--flip">
+      <div class="principle-text">
+        <p class="label">Corrections</p>
+        <h3>Corrections without erasure</h3>
+        <p>Regulated records are append-only: the application's database role cannot change or delete them, and corrections are new, attributed entries with a reason.</p>
+      </div>
+      <figure class="screen" aria-labelledby="fig-corr-cap">
+        <div class="frame" aria-hidden="true">
+          <div class="frame-bar"><span class="label">Step 6 · pH of buffer</span><span class="label">History</span></div>
+          <div class="frame-body">
+            <div class="entry entry--old">
+              <div class="entry-top"><span class="val">7.41</span><span class="status status--muted"><svg width="12" height="12" viewBox="0 0 12 12" focusable="false"><circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 6h6" stroke="currentColor" stroke-width="1.5"/></svg>Superseded</span></div>
+              <p class="who">A. Patel · 10:12 UTC · kept as evidence</p>
+            </div>
+            <div class="entry entry--new">
+              <div class="entry-top"><span class="val">7.14</span><span class="status status--signed"><svg width="12" height="12" viewBox="0 0 12 12" focusable="false"><circle cx="6" cy="6" r="6" fill="currentColor"/><path d="M3.2 6.2l1.9 1.9 3.8-4" fill="none" stroke="#fff" stroke-width="1.5"/></svg>Effective</span></div>
+              <p>Reason: digits transposed when transcribing from the meter.</p>
+              <p class="who">A. Patel · 10:19 UTC · correction</p>
+            </div>
+          </div>
+        </div>
+        <figcaption id="fig-corr-cap">Illustrative rendering. Names and values are fictional.</figcaption>
+      </figure>
+    </article>
+
+    <article class="principle">
+      <div class="principle-text">
+        <p class="label">Review</p>
+        <h3>Review by exception</h3>
+        <p>Batch review is designed to start from what departed from the expected: corrected values, entries outside their limits, refused attempts and deviations, rather than from every line of the record.</p>
+              </div>
+      <figure class="screen" aria-labelledby="fig-rbe-cap">
+        <div class="frame" aria-hidden="true">
+          <div class="frame-bar"><span class="label">Batch B-0142 · Review</span><span class="label">4 exceptions</span></div>
+          <div class="frame-body">
+            <ul class="xlist">
+              <li><span class="x-what">Value corrected</span><span class="x-where">Step 6 · pH of buffer · reason recorded</span>
+                <span class="status status--muted"><svg width="12" height="12" viewBox="0 0 12 12" focusable="false"><circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>To review</span></li>
+              <li><span class="x-what">Outside limits</span><span class="x-where">Step 9 · fill volume · above upper limit</span>
+                <span class="status status--dev"><svg width="12" height="12" viewBox="0 0 12 12" focusable="false"><path d="M6 1l5 10H1z" fill="currentColor"/></svg>Attention</span></li>
+              <li><span class="x-what">Signature attempt refused</span><span class="x-where">Step 9 · same person cannot verify own work</span>
+                <span class="status status--muted"><svg width="12" height="12" viewBox="0 0 12 12" focusable="false"><circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>To review</span></li>
+              <li><span class="x-what">Deviation DV-07</span><span class="x-where">Raised at step 9 · minor</span>
+                <span class="status status--signed"><svg width="12" height="12" viewBox="0 0 12 12" focusable="false"><circle cx="6" cy="6" r="6" fill="currentColor"/><path d="M3.2 6.2l1.9 1.9 3.8-4" fill="none" stroke="#fff" stroke-width="1.5"/></svg>Dispositioned</span></li>
+            </ul>
+          </div>
+        </div>
+        <figcaption id="fig-rbe-cap">Illustrative rendering. Names and values are fictional.</figcaption>
+      </figure>
+    </article>
+
+    <article class="principle principle--flip">
+      <div class="principle-text">
+        <p class="label">Release</p>
+        <h3>Release gated by data</h3>
+        <p>Release preconditions, such as steps complete and deviations dispositioned, are designed to be evaluated from the record itself and frozen into the signed release. An open major deviation is designed to block release, and release remains a signed human decision.</p>
+              </div>
+      <figure class="screen" aria-labelledby="fig-rel-cap">
+        <div class="frame" aria-hidden="true">
+          <div class="frame-bar"><span class="label">Batch B-0151 · Release readiness</span></div>
+          <div class="frame-body">
+            <div class="verdict">
+              <span class="status status--blocked"><svg width="12" height="12" viewBox="0 0 12 12" focusable="false"><circle cx="6" cy="6" r="6" fill="currentColor"/><path d="M3 6h6" stroke="#fff" stroke-width="1.6"/></svg>Blocked</span>
+              <strong>Not ready for release</strong>
+            </div>
+            <ul class="checks">
+              <li><span class="c-what">Steps complete</span><span class="c-why">12 of 12 signed</span>
+                <span class="status status--signed"><svg width="12" height="12" viewBox="0 0 12 12" focusable="false"><circle cx="6" cy="6" r="6" fill="currentColor"/><path d="M3.2 6.2l1.9 1.9 3.8-4" fill="none" stroke="#fff" stroke-width="1.5"/></svg>Met</span></li>
+              <li><span class="c-what">Deviations dispositioned</span><span class="c-why">DV-11 is open and classified major</span>
+                <span class="status status--blocked"><svg width="12" height="12" viewBox="0 0 12 12" focusable="false"><circle cx="6" cy="6" r="6" fill="currentColor"/><path d="M3 6h6" stroke="#fff" stroke-width="1.6"/></svg>Not met</span></li>
+              <li><span class="c-what">Audit trail review signed</span><span class="c-why">Waiting for the reviewer</span>
+                <span class="status status--muted"><svg width="12" height="12" viewBox="0 0 12 12" focusable="false"><circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Waiting</span></li>
+            </ul>
+          </div>
+        </div>
+        <figcaption id="fig-rel-cap">Illustrative rendering. Names and values are fictional.</figcaption>
+      </figure>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="capabilities" aria-labelledby="caps-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">03 · Capabilities</p>
+      <div>
+        <h2 id="caps-title">Joined up, not bolted together.</h2>
+        <p>The platform is being built on shared records, so what happens in one area reaches the others it affects, instead of waiting for someone to carry it across.</p>
+      </div>
+    </div>
+
+    <p class="label links-label" id="links-label">How the records are designed to connect</p>
+    <ol class="links" aria-labelledby="links-label">
+      <li>
+        <span class="link-from">A document is revised</span>
+        <svg class="link-arrow" width="28" height="12" viewBox="0 0 28 12" aria-hidden="true" focusable="false"><path d="M0 6h25M20 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span class="link-to">Retraining obligations are raised for the people it affects</span>
+      </li>
+      <li>
+        <span class="link-from">A major deviation is raised in a batch</span>
+        <svg class="link-arrow" width="28" height="12" viewBox="0 0 28 12" aria-hidden="true" focusable="false"><path d="M0 6h25M20 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span class="link-to">Release is blocked until it is dispositioned</span>
+      </li>
+      <li>
+        <span class="link-from">A nonconformance is assessed</span>
+        <svg class="link-arrow" width="28" height="12" viewBox="0 0 28 12" aria-hidden="true" focusable="false"><path d="M0 6h25M20 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span class="link-to">Its disposition is linked to the batch release</span>
+      </li>
+      <li>
+        <span class="link-from">A design record changes</span>
+        <svg class="link-arrow" width="28" height="12" viewBox="0 0 28 12" aria-hidden="true" focusable="false"><path d="M0 6h25M20 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span class="link-to">Design and risk evidence is held in one version-aware graph</span>
+      </li>
+    </ol>
+
+    <div class="caps-intro">
+      <p>Electronic batch records are one capability of the platform in development, alongside document control, training, CAPA, equipment and design control.</p>
+      <p class="caps-note">The platform is in development. This site describes work in progress, not a product on sale.</p>
+    </div>
+    <ul class="caps">
+      <li>
+        <div class="cap-top"><span class="label">Production</span></div>
+        <h3>Electronic batch records</h3>
+        <p>Master batch records, batch execution with second-person verification, review and release.</p>
+      </li>
+      <li>
+        <div class="cap-top"><span class="label">Documents</span></div>
+        <h3>Document control</h3>
+        <p>Controlled documents authored, reviewed and approved by electronic signature, with revision and training impact. Effectivity, periodic review and withdrawal are in development.</p>
+      </li>
+      <li>
+        <div class="cap-top"><span class="label">People</span></div>
+        <h3>Training and competence</h3>
+        <p>Signed competence requirements linked to controlled documents, and retraining obligations raised by revisions.</p>
+      </li>
+      <li>
+        <div class="cap-top"><span class="label">Quality</span></div>
+        <h3>CAPA</h3>
+        <p>Quality evaluation, investigation, actions and effectiveness review as signed records.</p>
+      </li>
+      <li>
+        <div class="cap-top"><span class="label">Quality</span></div>
+        <h3>Nonconformance</h3>
+        <p>Nonconformance assessment, disposition and concession, linked to batch release.</p>
+      </li>
+      <li>
+        <div class="cap-top"><span class="label">Assets</span></div>
+        <h3>Equipment</h3>
+        <p>Register, calibration, maintenance and qualification history.</p>
+      </li>
+      <li>
+        <div class="cap-top"><span class="label">Design</span></div>
+        <h3>Design control and risk management</h3>
+        <p>Design records held as a version-aware evidence graph.</p>
+      </li>
+      <li>
+        <div class="cap-top"><span class="label">Getting started</span></div>
+        <h3>Import from Word</h3>
+        <p>Existing Word batch records can be imported into a draft that a person reviews and approves.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="regulated" aria-labelledby="reg-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">04 · Built for regulated work</p>
+      <div>
+        <h2 id="reg-title">Designed with 21 CFR Part 11 and EU GMP Annex 11 expectations in mind.</h2>
+        <p>This describes how the platform is being designed. It is not a claim of compliance, certification or validation.</p>
+      </div>
+    </div>
+    <ul class="facts">
+      <li>
+        <p class="label">Infrastructure</p>
+        <h3>Region as a parameter</h3>
+        <p>Infrastructure is defined as code, with the hosting region as a deployment parameter.</p>
+      </li>
+      <li>
+        <p class="label">Scope</p>
+        <h3>Not a medical device</h3>
+        <p>The platform is not a medical device and does not process patient data.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="questions" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="label">05 · Straight answers</p></div>
+      <div>
+        <h2 id="faq-title">What we can say today, and what we will not say yet.</h2>
+        <p>Regulated buyers read claims carefully, and so do we. These are the questions a quality lead should ask any supplier, answered plainly.</p>
+      </div>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Can I buy the platform today?</summary>
+        <p>The platform is in development. This site describes work in progress, not a product on sale.</p>
+        <p>We are an early-stage company seeking investment and design partners.</p>
+      </details>
+      <details open>
+        <summary>Is it validated, or compliant with Part 11?</summary>
+        <p>Not yet, and we will not describe it as validated or compliant until there is evidence to show for it. It is designed with 21 CFR Part 11 and EU GMP Annex 11 expectations in mind.</p>
+      </details>
+      <details>
+        <summary>Who is it for?</summary>
+        <p>Medical device and IVD manufacturers first, and particularly smaller teams that need regulated records without a large quality department or IT function behind them.</p>
+      </details>
+      <details>
+        <summary>We have existing batch records in Word. Do we start again?</summary>
+        <p>Existing Word batch records can be imported into a draft that a person reviews and approves.</p>
+      </details>
+      <details>
+        <summary>What does a design partner do?</summary>
+        <p>A design partner works with us on real requirements: how their records should be structured, reviewed, signed and released. That work shapes what the platform does before it is offered more widely.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section cta" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div>
+      <p class="label">Contact</p>
+      <h2 id="contact-title">Help shape the platform.</h2>
+      <p>We are an early-stage company seeking investment and design partners.</p>
+      <p>If you run quality or production at a medical device or IVD manufacturer, or you invest in regulated software, we would like to hear from you.</p>
+    </div>
+    <div class="cta-card">
+      <p>To talk to us about investment or becoming a design partner, email <a href="mailto:info@probatumsystems.com">info@probatumsystems.com</a>.</p>
+      <a class="btn btn--primary" href="mailto:info@probatumsystems.com">Email Probatum Systems</a>
+    </div>
+  </div>
 </section>
 
 </main>
 
-<footer class="site">
-  <p>Statements last reviewed: 9 December 2026, against 569d0ac9.</p>
-  <p><a href="privacy-short.html">Privacy</a></p>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <p class="wordmark-foot">Probatum Systems</p>
+      <p>Statements last reviewed: 10 December 2026, against efbf32a4.</p>
+    </div>
+    <ul>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
 </footer>
 
 </body>
