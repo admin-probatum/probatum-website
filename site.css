@@ -1,5 +1,7 @@
 /*
- * probatum.tech, version 2 (10 December 2026). PROPOSED. NOT APPROVED. NOT PUBLISHED.
+ * probatum.tech, version 3: the sales site (13 December 2026). PROPOSED. NOT APPROVED. NOT PUBLISHED.
+ * Built from site-v2/site.css at efbf32a4. Every v2 rule is kept unchanged; the additions for v3 are at the end,
+ * under "Version 3 additions" (tile links, module pages, screenshot frames, the copyright line).
  *
  * WHY IT LOOKS THIS WAY. The site borrows the product's own v5 visual language (src/web/theme.ts V5_TOKENS,
  * src/web/v5.css), so a visitor who later sees the product sees the same company:
@@ -11,7 +13,7 @@
  * Values are COPIED, not imported: the site stays separate from the product (RULING 551 (10)).
  *
  * SAFETY. No script, no third-party request, no inline style (the CSP's style-src 'self' forbids it). The two font
- * files are the product's own vendored Geist files, served from this site (fonts/README.md).
+ * files are the product's own vendored Geist files, served from this site (site-v2/fonts at efbf32a4, byte copies).
  *
  * CONTRAST (WCAG 2.2, computed from these values): ink on ground 16.5:1; ink-2 on ground 10.6:1; ink-3 on ground
  * 6.3:1 and on sheet 6.9:1; signed green on sheet 6.6:1; amber on sheet 5.6:1; blocked on sheet 5.6:1; rail-ink on
@@ -318,6 +320,58 @@ figure.screen figcaption { margin-top: 12px; font-size: 0.8125rem; color: var(--
 .doc h1 { font-size: clamp(2.25rem, 4.5vw, 3.25rem); font-weight: 500; letter-spacing: -0.04em; line-height: 1.05; margin: 14px 0 36px; }
 .doc h2 { font-size: 1.25rem; font-weight: 600; letter-spacing: -0.015em; margin: 36px 0 10px; padding-top: 18px; border-top: 1px solid var(--rule-strong); }
 .doc p { color: var(--ink-2); margin: 0 0 12px; }
+
+/* ======================================================================================================
+ * Version 3 additions (13 December 2026)
+ * ====================================================================================================== */
+
+/* Tiles that open their module page. The whole tile is the link target (the link's ::after covers it), and the
+   link text stays the tile's heading, so a screen reader announces one link per module. */
+.caps li { position: relative; }
+.caps h3::after { content: " \2192"; color: var(--ink-3); font-weight: 400; }
+.cap-link { color: var(--ink); text-decoration: none; }
+.cap-link::after { content: ""; position: absolute; inset: 0; }
+.caps li:hover { background: var(--ground); }
+.caps li:hover .cap-link { color: var(--cobalt-text); text-decoration: underline; }
+.cap-link:focus-visible { outline: none; }
+.caps li:focus-within { outline: 3px solid var(--cobalt); outline-offset: -3px; }
+.links-label--after { margin-top: clamp(48px, 6vw, 72px); }
+/* The hero lead now sits directly above the buttons (the note beneath it was withdrawn, 13 December 2026): keep v2's gap. */
+.hero .lead + .actions { margin-top: 32px; }
+
+/* Module pages */
+.mod { padding: clamp(40px, 6vw, 72px) 0 clamp(56px, 8vw, 96px); }
+.crumb { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0 0 28px; padding: 0; font-family: var(--mono);
+  font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+.crumb li + li::before { content: "/"; margin-right: 8px; color: var(--edge); }
+.crumb a { color: var(--ink-3); }
+/* One column while the page ships text-only; two when a screenshot figure sits beside the heading. */
+.mod-head { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: start;
+  padding-bottom: clamp(36px, 5vw, 56px); border-bottom: 1px solid var(--rule-strong); }
+.mod-head:has(> .shot) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); }
+.mod h1 { font-size: clamp(2.25rem, 4.6vw, 3.5rem); line-height: 1.04; font-weight: 500; letter-spacing: -0.04em; margin: 12px 0 20px; }
+.mod .lead { font-size: clamp(1.125rem, 1.6vw, 1.3125rem); line-height: 1.5; color: var(--ink-2); margin: 0 0 24px; max-width: 32em; }
+.mod-body { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(28px, 5vw, 64px); }
+.mod-body section { padding: clamp(28px, 4vw, 40px) 0 0; }
+.mod-body h2 { font-size: 1.3125rem; font-weight: 600; letter-spacing: -0.015em; margin: 0 0 12px; padding-top: 14px; border-top: 1.5px solid var(--ink); }
+.mod-body p { margin: 0 0 12px; color: var(--ink-2); max-width: 36em; }
+.mod-body ul { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--rule); }
+.mod-body li { padding: 9px 0; border-bottom: 1px solid var(--rule); color: var(--ink-2); }
+.mod-cta { margin-top: clamp(40px, 6vw, 64px); background: var(--sheet); border: 1px solid var(--rule-strong); border-top: 1.5px solid var(--ink);
+  padding: 28px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 32px; }
+.mod-cta p { margin: 0; color: var(--ink-2); max-width: 36em; }
+
+/* A screenshot from the demonstration environment. Until the image exists, the frame holds a placeholder that names
+   the screen to capture; a published page carries the image, never the placeholder. */
+.shot { margin: 0; }
+.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--rule-strong); background: var(--sheet); }
+.shot-todo { display: flex; align-items: center; justify-content: center; min-height: 240px; padding: 24px; text-align: center;
+  border: 1px dashed var(--amber); background: var(--amber-soft); color: var(--amber); font-size: 0.875rem; }
+.shot figcaption { margin-top: 12px; font-size: 0.8125rem; color: var(--ink-3); }
+
+@media (max-width: 960px) {
+  .mod-head, .mod-body { grid-template-columns: minmax(0, 1fr); }
+}
 
 /* ---- Responsive ---- */
 @media (max-width: 960px) {

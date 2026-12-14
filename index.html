@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
-<meta name="description" content="Probatum Systems is developing a configurable compliance management software platform, initially for medical device and IVD manufacturers.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Probatum Systems makes compliance management software for medical device and IVD manufacturers.">
 <title>Probatum Systems</title>
 <link rel="stylesheet" href="site.css">
 </head>
@@ -20,11 +20,10 @@
     </a>
     <nav class="site-nav" aria-label="Main">
       <ul>
-        <li><a href="#approach">Approach</a></li>
-        <li><a href="#capabilities">Capabilities</a></li>
-        <li><a href="#regulated">Regulated work</a></li>
+        <li><a href="#modules">Modules</a></li>
+        <li><a href="#how">How it works</a></li>
         <li><a href="#questions">Questions</a></li>
-        <li class="nav-cta-item"><a class="nav-cta" href="#contact">Contact</a></li>
+        <li class="nav-cta-item"><a class="nav-cta" href="#demonstration">Book a demonstration</a></li>
       </ul>
     </nav>
   </div>
@@ -36,18 +35,13 @@
   <div class="wrap">
     <div>
       <p class="hero-eyebrow">
-        <span class="status status--dev">
-          <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6 1a5 5 0 0 1 0 10z" fill="currentColor"/></svg>
-          In development
-        </span>
         <span class="label">For medical device and IVD manufacturers</span>
       </p>
       <h1 id="hero-title">Joined-up quality. Records built to prove what happened.</h1>
-      <p class="lead">Probatum Systems is developing a configurable compliance management software platform, initially for medical device and IVD manufacturers.</p>
-      <p class="note">The platform is in development. This site describes work in progress, not a product on sale.</p>
+      <p class="lead">Probatum Systems makes compliance management software for medical device and IVD manufacturers.</p>
       <div class="actions">
-        <a class="btn btn--primary" href="mailto:info@probatumsystems.com">Talk to us about design partnership</a>
-        <a class="btn btn--ghost" href="#approach">See the approach</a>
+        <a class="btn btn--primary" href="mailto:info@probatumsystems.com?subject=Demonstration%20request">Book a demonstration</a>
+        <a class="btn btn--ghost" href="#how">See how it works</a>
       </div>
     </div>
 
@@ -82,7 +76,7 @@
           <div class="hash"><span>Signed content · SHA-256</span><span>3f9a 07c2 … 8d41 c21e</span></div>
         </div>
       </div>
-      <figcaption id="fig-step-cap">Illustrative rendering of a batch step in the platform in development. Names and values are fictional.</figcaption>
+      <figcaption id="fig-step-cap">Illustrative rendering of a batch step in the platform. Names and values are fictional.</figcaption>
     </figure>
   </div>
 </section>
@@ -129,13 +123,71 @@
   </div>
 </section>
 
-<section class="section section--sunk" id="approach" aria-labelledby="approach-title">
+<section class="section" id="modules" aria-labelledby="caps-title">
   <div class="wrap">
     <div class="section-head">
-      <p class="label">02 · The approach</p>
+      <p class="label">02 · Modules</p>
+      <div>
+        <h2 id="caps-title">Joined up, not bolted together.</h2>
+        <p>The platform's modules share one set of records, so a decision in one area can reach the records it affects, instead of waiting for someone to carry it across.</p>
+      </div>
+    </div>
+
+    <div class="caps-intro">
+      <p>Electronic batch records are one capability of the platform, alongside document control, CAPA, nonconformance and equipment.</p>
+      <p class="caps-note">Select a module to read what it does.</p>
+    </div>
+    <ul class="caps">
+      <li>
+        <div class="cap-top"><span class="label">Production</span></div>
+        <h3><a class="cap-link" href="modules/batch-records/">Electronic batch records</a></h3>
+        <p>Master batch records, batch execution with second-person verification, review and release.</p>
+      </li>
+      <li>
+        <div class="cap-top"><span class="label">Documents</span></div>
+        <h3><a class="cap-link" href="modules/document-control/">Document control</a></h3>
+        <p>Controlled documents authored, reviewed and approved by electronic signature, with revision and training impact.</p>
+      </li>
+      <li>
+        <div class="cap-top"><span class="label">Quality</span></div>
+        <h3><a class="cap-link" href="modules/capa/">CAPA</a></h3>
+        <p>Quality evaluations decided by electronic signature, opening CAPAs that record the problem and its extent.</p>
+      </li>
+      <li>
+        <div class="cap-top"><span class="label">Quality</span></div>
+        <h3><a class="cap-link" href="modules/nonconformance/">Nonconformance</a></h3>
+        <p>Quality exceptions reported, linked, contained and assessed by electronic signature, with the batches and lots linked to them held from release.</p>
+      </li>
+      <li>
+        <div class="cap-top"><span class="label">Assets</span></div>
+        <h3><a class="cap-link" href="modules/equipment/">Equipment</a></h3>
+        <p>An equipment register with calibration records.</p>
+      </li>
+      <li>
+        <div class="cap-top"><span class="label">Getting started</span></div>
+        <h3><a class="cap-link" href="modules/import-from-word/">Import from Word</a></h3>
+        <p>Existing Word batch records can be imported into a draft that a person reviews and approves.</p>
+      </li>
+    </ul>
+
+    <p class="label links-label links-label--after" id="links-label">How the records connect</p>
+    <ol class="links" aria-labelledby="links-label">
+      <li>
+        <span class="link-from">A nonconformance's assessment is signed</span>
+        <svg class="link-arrow" width="28" height="12" viewBox="0 0 28 12" aria-hidden="true" focusable="false"><path d="M0 6h25M20 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span class="link-to">The batches and lots linked to it are held from release</span>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section--sunk" id="how" aria-labelledby="approach-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label">03 · How it works</p>
       <div>
         <h2 id="approach-title">Records that carry their own evidence.</h2>
-        <p>Joining records up is only half of it. The platform is being designed so that each record also shows who did what, when, and on what basis, and so that a reviewer can rely on the record rather than re-checking it.</p>
+        <p>Each record in the platform shows who did what, when, and on what basis, so a reviewer reads the evidence in the record instead of reconstructing it.</p>
       </div>
     </div>
 
@@ -195,8 +247,8 @@
       <div class="principle-text">
         <p class="label">Review</p>
         <h3>Review by exception</h3>
-        <p>Batch review is designed to start from what departed from the expected: corrected values, entries outside their limits, refused attempts and deviations, rather than from every line of the record.</p>
-              </div>
+        <p>Batch review starts from what departed from the expected: corrected values, entries outside their limits, refused attempts and deviations, rather than from every line of the record.</p>
+      </div>
       <figure class="screen" aria-labelledby="fig-rbe-cap">
         <div class="frame" aria-hidden="true">
           <div class="frame-bar"><span class="label">Batch B-0142 · Review</span><span class="label">4 exceptions</span></div>
@@ -221,8 +273,8 @@
       <div class="principle-text">
         <p class="label">Release</p>
         <h3>Release gated by data</h3>
-        <p>Release preconditions, such as steps complete and deviations dispositioned, are designed to be evaluated from the record itself and frozen into the signed release. An open major deviation is designed to block release, and release remains a signed human decision.</p>
-              </div>
+        <p>Release preconditions, such as all mandatory steps complete and signed and the audit trail review signed, are evaluated from the record itself and frozen into the signed release. Release is a signed human decision.</p>
+      </div>
       <figure class="screen" aria-labelledby="fig-rel-cap">
         <div class="frame" aria-hidden="true">
           <div class="frame-bar"><span class="label">Batch B-0151 · Release readiness</span></div>
@@ -234,7 +286,7 @@
             <ul class="checks">
               <li><span class="c-what">Steps complete</span><span class="c-why">12 of 12 signed</span>
                 <span class="status status--signed"><svg width="12" height="12" viewBox="0 0 12 12" focusable="false"><circle cx="6" cy="6" r="6" fill="currentColor"/><path d="M3.2 6.2l1.9 1.9 3.8-4" fill="none" stroke="#fff" stroke-width="1.5"/></svg>Met</span></li>
-              <li><span class="c-what">Deviations dispositioned</span><span class="c-why">DV-11 is open and classified major</span>
+              <li><span class="c-what">No quality exception holds this batch</span><span class="c-why">QE-04 is assessed and holds this batch</span>
                 <span class="status status--blocked"><svg width="12" height="12" viewBox="0 0 12 12" focusable="false"><circle cx="6" cy="6" r="6" fill="currentColor"/><path d="M3 6h6" stroke="#fff" stroke-width="1.6"/></svg>Not met</span></li>
               <li><span class="c-what">Audit trail review signed</span><span class="c-why">Waiting for the reviewer</span>
                 <span class="status status--muted"><svg width="12" height="12" viewBox="0 0 12 12" focusable="false"><circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Waiting</span></li>
@@ -247,96 +299,13 @@
   </div>
 </section>
 
-<section class="section" id="capabilities" aria-labelledby="caps-title">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="label">03 · Capabilities</p>
-      <div>
-        <h2 id="caps-title">Joined up, not bolted together.</h2>
-        <p>The platform is being built on shared records, so what happens in one area reaches the others it affects, instead of waiting for someone to carry it across.</p>
-      </div>
-    </div>
-
-    <p class="label links-label" id="links-label">How the records are designed to connect</p>
-    <ol class="links" aria-labelledby="links-label">
-      <li>
-        <span class="link-from">A document is revised</span>
-        <svg class="link-arrow" width="28" height="12" viewBox="0 0 28 12" aria-hidden="true" focusable="false"><path d="M0 6h25M20 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-        <span class="link-to">Retraining obligations are raised for the people it affects</span>
-      </li>
-      <li>
-        <span class="link-from">A major deviation is raised in a batch</span>
-        <svg class="link-arrow" width="28" height="12" viewBox="0 0 28 12" aria-hidden="true" focusable="false"><path d="M0 6h25M20 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-        <span class="link-to">Release is blocked until it is dispositioned</span>
-      </li>
-      <li>
-        <span class="link-from">A nonconformance is assessed</span>
-        <svg class="link-arrow" width="28" height="12" viewBox="0 0 28 12" aria-hidden="true" focusable="false"><path d="M0 6h25M20 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-        <span class="link-to">Its disposition is linked to the batch release</span>
-      </li>
-      <li>
-        <span class="link-from">A design record changes</span>
-        <svg class="link-arrow" width="28" height="12" viewBox="0 0 28 12" aria-hidden="true" focusable="false"><path d="M0 6h25M20 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-        <span class="link-to">Design and risk evidence is held in one version-aware graph</span>
-      </li>
-    </ol>
-
-    <div class="caps-intro">
-      <p>Electronic batch records are one capability of the platform in development, alongside document control, training, CAPA, equipment and design control.</p>
-      <p class="caps-note">The platform is in development. This site describes work in progress, not a product on sale.</p>
-    </div>
-    <ul class="caps">
-      <li>
-        <div class="cap-top"><span class="label">Production</span></div>
-        <h3>Electronic batch records</h3>
-        <p>Master batch records, batch execution with second-person verification, review and release.</p>
-      </li>
-      <li>
-        <div class="cap-top"><span class="label">Documents</span></div>
-        <h3>Document control</h3>
-        <p>Controlled documents authored, reviewed and approved by electronic signature, with revision and training impact. Effectivity, periodic review and withdrawal are in development.</p>
-      </li>
-      <li>
-        <div class="cap-top"><span class="label">People</span></div>
-        <h3>Training and competence</h3>
-        <p>Signed competence requirements linked to controlled documents, and retraining obligations raised by revisions.</p>
-      </li>
-      <li>
-        <div class="cap-top"><span class="label">Quality</span></div>
-        <h3>CAPA</h3>
-        <p>Quality evaluation, investigation, actions and effectiveness review as signed records.</p>
-      </li>
-      <li>
-        <div class="cap-top"><span class="label">Quality</span></div>
-        <h3>Nonconformance</h3>
-        <p>Nonconformance assessment, disposition and concession, linked to batch release.</p>
-      </li>
-      <li>
-        <div class="cap-top"><span class="label">Assets</span></div>
-        <h3>Equipment</h3>
-        <p>Register, calibration, maintenance and qualification history.</p>
-      </li>
-      <li>
-        <div class="cap-top"><span class="label">Design</span></div>
-        <h3>Design control and risk management</h3>
-        <p>Design records held as a version-aware evidence graph.</p>
-      </li>
-      <li>
-        <div class="cap-top"><span class="label">Getting started</span></div>
-        <h3>Import from Word</h3>
-        <p>Existing Word batch records can be imported into a draft that a person reviews and approves.</p>
-      </li>
-    </ul>
-  </div>
-</section>
-
 <section class="band" id="regulated" aria-labelledby="reg-title">
   <div class="wrap">
     <div class="section-head">
       <p class="label">04 · Built for regulated work</p>
       <div>
         <h2 id="reg-title">Designed with 21 CFR Part 11 and EU GMP Annex 11 expectations in mind.</h2>
-        <p>This describes how the platform is being designed. It is not a claim of compliance, certification or validation.</p>
+        <p>This describes how the platform is designed. It is not a claim of compliance, certification or validation.</p>
       </div>
     </div>
     <ul class="facts">
@@ -359,19 +328,18 @@
     <div class="section-head">
       <div><p class="label">05 · Straight answers</p></div>
       <div>
-        <h2 id="faq-title">What we can say today, and what we will not say yet.</h2>
+        <h2 id="faq-title">What we can say, and what we do not claim.</h2>
         <p>Regulated buyers read claims carefully, and so do we. These are the questions a quality lead should ask any supplier, answered plainly.</p>
       </div>
     </div>
     <div class="faq">
-      <details>
-        <summary>Can I buy the platform today?</summary>
-        <p>The platform is in development. This site describes work in progress, not a product on sale.</p>
-        <p>We are an early-stage company seeking investment and design partners.</p>
+      <details open>
+        <summary>Can we use it today?</summary>
+        <p>You can see the platform working today in our demonstration environment, on synthetic data. Email info@probatumsystems.com to talk it through.</p>
       </details>
       <details open>
         <summary>Is it validated, or compliant with Part 11?</summary>
-        <p>Not yet, and we will not describe it as validated or compliant until there is evidence to show for it. It is designed with 21 CFR Part 11 and EU GMP Annex 11 expectations in mind.</p>
+        <p>No. We do not describe it as validated or compliant without evidence to show for it. It is designed with 21 CFR Part 11 and EU GMP Annex 11 expectations in mind.</p>
       </details>
       <details>
         <summary>Who is it for?</summary>
@@ -382,24 +350,24 @@
         <p>Existing Word batch records can be imported into a draft that a person reviews and approves.</p>
       </details>
       <details>
-        <summary>What does a design partner do?</summary>
-        <p>A design partner works with us on real requirements: how their records should be structured, reviewed, signed and released. That work shapes what the platform does before it is offered more widely.</p>
+        <summary>What does a demonstration show?</summary>
+        <p>We show the platform working on synthetic records: a batch executed, verified, reviewed and released; a quality evaluation decided and a CAPA opened; a quality exception assessed and its batch held from release; and a calibration recorded.</p>
       </details>
     </div>
   </div>
 </section>
 
-<section class="section cta" id="contact" aria-labelledby="contact-title">
+<section class="section cta" id="demonstration" aria-labelledby="contact-title">
   <div class="wrap">
     <div>
-      <p class="label">Contact</p>
-      <h2 id="contact-title">Help shape the platform.</h2>
-      <p>We are an early-stage company seeking investment and design partners.</p>
-      <p>If you run quality or production at a medical device or IVD manufacturer, or you invest in regulated software, we would like to hear from you.</p>
+      <p class="label">06 · See it working</p>
+      <h2 id="contact-title">Book a demonstration.</h2>
+      <p>We walk you through the platform in our demonstration environment, on synthetic records, and answer your questions as we go.</p>
+      <p>If you run quality, regulatory or production at a medical device or IVD manufacturer, we would like to show you.</p>
     </div>
-    <div class="cta-card">
-      <p>To talk to us about investment or becoming a design partner, email <a href="mailto:info@probatumsystems.com">info@probatumsystems.com</a>.</p>
-      <a class="btn btn--primary" href="mailto:info@probatumsystems.com">Email Probatum Systems</a>
+    <div class="cta-card" id="contact">
+      <p>To book a demonstration or ask a question, email <a href="mailto:info@probatumsystems.com">info@probatumsystems.com</a>.</p>
+      <a class="btn btn--primary" href="mailto:info@probatumsystems.com?subject=Demonstration%20request">Book a demonstration</a>
     </div>
   </div>
 </section>
@@ -410,7 +378,8 @@
   <div class="wrap">
     <div>
       <p class="wordmark-foot">Probatum Systems</p>
-      <p>Statements last reviewed: 10 December 2026, against efbf32a4.</p>
+      <p>© 2026 Probatum Systems. All rights reserved.</p>
+      <p>Statements last reviewed: 14 December 2026, against 60c728c4.</p>
     </div>
     <ul>
       <li><a href="privacy.html">Privacy</a></li>
